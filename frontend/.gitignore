@@ -1,0 +1,50 @@
+# Dependencies
+/node_modules
+.pnpm-store
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+
+# Production build files
+/build
+/dist
+/public/build
+/out
+.next/ # Next.js build output
+.nuxt/ # Nuxt.js build / generate output
+.svelte-kit/ # Sveltekit cache directory
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS and IDE files
+.DS_Store
+.cache
+.parcel-cache
+.vscode/ # VSCode configuration files
+.idea/ # WebStorm/IntelliJ configuration files
+*.iml # WebStorm/IntelliJ project files
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Optional: if you have a dedicated server directory
+# server/node_modules
+
+# Optional: Testing and coverage
+coverage
